@@ -1,0 +1,22 @@
+# 数据 & 中间产物（队员各自下载，不进仓库）
+train/*.csv
+test_demo/*.npy
+*.npy
+*.csv
+train.log
+*.zip
+
+# 模型权重（太大，用其他方式共享 —— 微信/网盘/Release）
+checkpoints/*.pt
+checkpoints/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+[
+  {
+    "model_name": "itransformer",
+    "pred_len": 96,
+    "best_val_mse": 0.0041573730762444975,
+    "ckpt": "checkpoints\\itransformer_L96.pt"
+  }
+]
