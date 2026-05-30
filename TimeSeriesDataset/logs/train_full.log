@@ -1,0 +1,415 @@
+[itransformer|L=96] device=cuda
+  train windows: 17809  val windows: 1905
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 1.63M
+  ep001 train_mse=0.00658 val_mse=0.00446 lr=4.99e-04 time=5.0s *
+  ep002 train_mse=0.00481 val_mse=0.00405 lr=4.95e-04 time=4.3s *
+  ep003 train_mse=0.00437 val_mse=0.00382 lr=4.88e-04 time=4.4s *
+  ep004 train_mse=0.00410 val_mse=0.00363 lr=4.79e-04 time=4.5s *
+  ep005 train_mse=0.00392 val_mse=0.00355 lr=4.67e-04 time=4.4s *
+  ep006 train_mse=0.00381 val_mse=0.00350 lr=4.53e-04 time=4.9s *
+  ep007 train_mse=0.00373 val_mse=0.00343 lr=4.36e-04 time=5.4s *
+  ep008 train_mse=0.00366 val_mse=0.00343 lr=4.18e-04 time=4.6s *
+  ep009 train_mse=0.00359 val_mse=0.00342 lr=3.98e-04 time=4.7s *
+  ep010 train_mse=0.00353 val_mse=0.00336 lr=3.76e-04 time=5.4s *
+  ep011 train_mse=0.00347 val_mse=0.00337 lr=3.53e-04 time=5.8s
+  ep012 train_mse=0.00342 val_mse=0.00336 lr=3.29e-04 time=5.6s
+  ep013 train_mse=0.00338 val_mse=0.00334 lr=3.04e-04 time=5.4s *
+  ep014 train_mse=0.00334 val_mse=0.00329 lr=2.78e-04 time=6.2s *
+  ep015 train_mse=0.00331 val_mse=0.00330 lr=2.53e-04 time=7.1s
+  ep016 train_mse=0.00327 val_mse=0.00329 lr=2.27e-04 time=6.7s
+  ep017 train_mse=0.00325 val_mse=0.00339 lr=2.01e-04 time=6.1s
+  ep018 train_mse=0.00322 val_mse=0.00333 lr=1.76e-04 time=5.9s
+  ep019 train_mse=0.00320 val_mse=0.00330 lr=1.52e-04 time=6.3s
+  ep020 train_mse=0.00318 val_mse=0.00327 lr=1.29e-04 time=5.6s *
+  ep021 train_mse=0.00316 val_mse=0.00328 lr=1.07e-04 time=5.5s
+  ep022 train_mse=0.00314 val_mse=0.00333 lr=8.69e-05 time=5.2s
+  ep023 train_mse=0.00312 val_mse=0.00334 lr=6.86e-05 time=5.1s
+  ep024 train_mse=0.00311 val_mse=0.00331 lr=5.23e-05 time=5.7s
+  ep025 train_mse=0.00310 val_mse=0.00331 lr=3.82e-05 time=5.3s
+  ep026 train_mse=0.00309 val_mse=0.00334 lr=2.64e-05 time=5.4s
+  early stop @ epoch 26 (best ep 20 val=0.00327)
+[itransformer|L=96] BEST val_mse=0.00327 -> checkpoints\itransformer_L96.pt
+[itransformer|L=192] device=cuda
+  train windows: 17713  val windows: 1809
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 1.66M
+  ep001 train_mse=0.00699 val_mse=0.00490 lr=4.99e-04 time=5.6s *
+  ep002 train_mse=0.00510 val_mse=0.00457 lr=4.95e-04 time=5.7s *
+  ep003 train_mse=0.00476 val_mse=0.00434 lr=4.88e-04 time=5.2s *
+  ep004 train_mse=0.00454 val_mse=0.00420 lr=4.79e-04 time=5.5s *
+  ep005 train_mse=0.00438 val_mse=0.00409 lr=4.67e-04 time=5.6s *
+  ep006 train_mse=0.00427 val_mse=0.00402 lr=4.53e-04 time=5.8s *
+  ep007 train_mse=0.00420 val_mse=0.00399 lr=4.36e-04 time=5.6s *
+  ep008 train_mse=0.00415 val_mse=0.00395 lr=4.18e-04 time=5.8s *
+  ep009 train_mse=0.00409 val_mse=0.00393 lr=3.98e-04 time=6.2s *
+  ep010 train_mse=0.00404 val_mse=0.00392 lr=3.76e-04 time=5.5s *
+  ep011 train_mse=0.00400 val_mse=0.00386 lr=3.53e-04 time=5.3s *
+  ep012 train_mse=0.00396 val_mse=0.00382 lr=3.29e-04 time=6.2s *
+  ep013 train_mse=0.00392 val_mse=0.00387 lr=3.04e-04 time=5.9s
+  ep014 train_mse=0.00388 val_mse=0.00384 lr=2.78e-04 time=7.5s
+  ep015 train_mse=0.00384 val_mse=0.00387 lr=2.53e-04 time=5.8s
+  ep016 train_mse=0.00381 val_mse=0.00390 lr=2.27e-04 time=6.0s
+  ep017 train_mse=0.00377 val_mse=0.00390 lr=2.01e-04 time=6.7s
+  ep018 train_mse=0.00375 val_mse=0.00390 lr=1.76e-04 time=7.4s
+  early stop @ epoch 18 (best ep 12 val=0.00382)
+[itransformer|L=192] BEST val_mse=0.00382 -> checkpoints\itransformer_L192.pt
+[itransformer|L=336] device=cuda
+  train windows: 17569  val windows: 1665
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 1.69M
+  ep001 train_mse=0.00775 val_mse=0.00543 lr=4.99e-04 time=8.0s *
+  ep002 train_mse=0.00571 val_mse=0.00514 lr=4.95e-04 time=7.2s *
+  ep003 train_mse=0.00539 val_mse=0.00490 lr=4.88e-04 time=7.0s *
+  ep004 train_mse=0.00515 val_mse=0.00474 lr=4.79e-04 time=8.6s *
+  ep005 train_mse=0.00498 val_mse=0.00462 lr=4.67e-04 time=8.5s *
+  ep006 train_mse=0.00487 val_mse=0.00451 lr=4.53e-04 time=7.7s *
+  ep007 train_mse=0.00479 val_mse=0.00450 lr=4.36e-04 time=7.3s *
+  ep008 train_mse=0.00470 val_mse=0.00441 lr=4.18e-04 time=7.0s *
+  ep009 train_mse=0.00466 val_mse=0.00436 lr=3.98e-04 time=6.0s *
+  ep010 train_mse=0.00460 val_mse=0.00429 lr=3.76e-04 time=7.5s *
+  ep011 train_mse=0.00455 val_mse=0.00429 lr=3.53e-04 time=6.9s *
+  ep012 train_mse=0.00450 val_mse=0.00435 lr=3.29e-04 time=6.5s
+  ep013 train_mse=0.00445 val_mse=0.00431 lr=3.04e-04 time=6.4s
+  ep014 train_mse=0.00442 val_mse=0.00430 lr=2.78e-04 time=6.8s
+  ep015 train_mse=0.00437 val_mse=0.00423 lr=2.53e-04 time=7.0s *
+  ep016 train_mse=0.00433 val_mse=0.00446 lr=2.27e-04 time=5.9s
+  ep017 train_mse=0.00430 val_mse=0.00447 lr=2.01e-04 time=6.0s
+  ep018 train_mse=0.00426 val_mse=0.00443 lr=1.76e-04 time=6.1s
+  ep019 train_mse=0.00423 val_mse=0.00442 lr=1.52e-04 time=6.1s
+  ep020 train_mse=0.00420 val_mse=0.00466 lr=1.29e-04 time=6.2s
+  ep021 train_mse=0.00417 val_mse=0.00454 lr=1.07e-04 time=6.2s
+  early stop @ epoch 21 (best ep 15 val=0.00423)
+[itransformer|L=336] BEST val_mse=0.00423 -> checkpoints\itransformer_L336.pt
+[itransformer|L=720] device=cuda
+  train windows: 17185  val windows: 1281
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 1.79M
+  ep001 train_mse=0.00924 val_mse=0.00625 lr=4.99e-04 time=8.4s *
+  ep002 train_mse=0.00693 val_mse=0.00590 lr=4.95e-04 time=8.4s *
+  ep003 train_mse=0.00655 val_mse=0.00553 lr=4.88e-04 time=8.1s *
+  ep004 train_mse=0.00626 val_mse=0.00528 lr=4.79e-04 time=8.8s *
+  ep005 train_mse=0.00605 val_mse=0.00512 lr=4.67e-04 time=7.7s *
+  ep006 train_mse=0.00590 val_mse=0.00498 lr=4.53e-04 time=7.8s *
+  ep007 train_mse=0.00577 val_mse=0.00509 lr=4.36e-04 time=7.9s
+  ep008 train_mse=0.00563 val_mse=0.00494 lr=4.18e-04 time=7.4s *
+  ep009 train_mse=0.00555 val_mse=0.00492 lr=3.98e-04 time=7.5s *
+  ep010 train_mse=0.00545 val_mse=0.00504 lr=3.76e-04 time=8.0s
+  ep011 train_mse=0.00541 val_mse=0.00475 lr=3.53e-04 time=8.0s *
+  ep012 train_mse=0.00533 val_mse=0.00483 lr=3.29e-04 time=7.3s
+  ep013 train_mse=0.00527 val_mse=0.00479 lr=3.04e-04 time=7.7s
+  ep014 train_mse=0.00522 val_mse=0.00472 lr=2.78e-04 time=7.7s *
+  ep015 train_mse=0.00516 val_mse=0.00476 lr=2.53e-04 time=8.5s
+  ep016 train_mse=0.00513 val_mse=0.00486 lr=2.27e-04 time=7.7s
+  ep017 train_mse=0.00507 val_mse=0.00483 lr=2.01e-04 time=7.7s
+  ep018 train_mse=0.00504 val_mse=0.00475 lr=1.76e-04 time=8.0s
+  ep019 train_mse=0.00500 val_mse=0.00480 lr=1.52e-04 time=7.8s
+  ep020 train_mse=0.00497 val_mse=0.00470 lr=1.29e-04 time=7.8s *
+  ep021 train_mse=0.00494 val_mse=0.00470 lr=1.07e-04 time=7.9s *
+  ep022 train_mse=0.00492 val_mse=0.00468 lr=8.69e-05 time=8.6s *
+  ep023 train_mse=0.00490 val_mse=0.00474 lr=6.86e-05 time=8.2s
+  ep024 train_mse=0.00489 val_mse=0.00479 lr=5.23e-05 time=8.0s
+  ep025 train_mse=0.00487 val_mse=0.00475 lr=3.82e-05 time=7.8s
+  ep026 train_mse=0.00486 val_mse=0.00478 lr=2.64e-05 time=7.9s
+  ep027 train_mse=0.00485 val_mse=0.00477 lr=1.71e-05 time=9.0s
+  ep028 train_mse=0.00484 val_mse=0.00476 lr=1.04e-05 time=9.1s
+  early stop @ epoch 28 (best ep 22 val=0.00468)
+[itransformer|L=720] BEST val_mse=0.00468 -> checkpoints\itransformer_L720.pt
+[dlinear|L=96] device=cuda
+  train windows: 17809  val windows: 1905
+  model params: 0.02M
+  ep001 train_mse=0.00798 val_mse=0.00539 lr=4.99e-04 time=2.9s *
+  ep002 train_mse=0.00553 val_mse=0.00498 lr=4.95e-04 time=2.5s *
+  ep003 train_mse=0.00521 val_mse=0.00479 lr=4.88e-04 time=2.8s *
+  ep004 train_mse=0.00506 val_mse=0.00469 lr=4.79e-04 time=2.4s *
+  ep005 train_mse=0.00497 val_mse=0.00463 lr=4.67e-04 time=2.5s *
+  ep006 train_mse=0.00492 val_mse=0.00458 lr=4.53e-04 time=2.2s *
+  ep007 train_mse=0.00488 val_mse=0.00456 lr=4.36e-04 time=2.1s *
+  ep008 train_mse=0.00486 val_mse=0.00453 lr=4.18e-04 time=2.2s *
+  ep009 train_mse=0.00484 val_mse=0.00451 lr=3.98e-04 time=2.1s *
+  ep010 train_mse=0.00482 val_mse=0.00450 lr=3.76e-04 time=2.1s *
+  ep011 train_mse=0.00481 val_mse=0.00449 lr=3.53e-04 time=2.0s *
+  ep012 train_mse=0.00480 val_mse=0.00449 lr=3.29e-04 time=2.3s *
+  ep013 train_mse=0.00480 val_mse=0.00447 lr=3.04e-04 time=2.1s *
+  ep014 train_mse=0.00479 val_mse=0.00447 lr=2.78e-04 time=2.2s *
+  ep015 train_mse=0.00479 val_mse=0.00446 lr=2.53e-04 time=2.0s *
+  ep016 train_mse=0.00478 val_mse=0.00446 lr=2.27e-04 time=2.0s *
+  ep017 train_mse=0.00478 val_mse=0.00445 lr=2.01e-04 time=1.9s *
+  ep018 train_mse=0.00478 val_mse=0.00445 lr=1.76e-04 time=1.9s *
+  ep019 train_mse=0.00477 val_mse=0.00445 lr=1.52e-04 time=1.8s *
+  ep020 train_mse=0.00477 val_mse=0.00445 lr=1.29e-04 time=1.8s *
+  ep021 train_mse=0.00477 val_mse=0.00445 lr=1.07e-04 time=1.8s *
+  ep022 train_mse=0.00477 val_mse=0.00445 lr=8.69e-05 time=1.9s
+  ep023 train_mse=0.00477 val_mse=0.00445 lr=6.86e-05 time=2.1s
+  ep024 train_mse=0.00477 val_mse=0.00445 lr=5.23e-05 time=1.8s *
+  ep025 train_mse=0.00477 val_mse=0.00445 lr=3.82e-05 time=1.7s
+  ep026 train_mse=0.00477 val_mse=0.00445 lr=2.64e-05 time=1.6s
+  ep027 train_mse=0.00476 val_mse=0.00445 lr=1.71e-05 time=1.9s
+  ep028 train_mse=0.00477 val_mse=0.00445 lr=1.04e-05 time=1.8s
+  ep029 train_mse=0.00477 val_mse=0.00445 lr=6.36e-06 time=2.0s
+  ep030 train_mse=0.00476 val_mse=0.00445 lr=5.00e-06 time=2.2s
+  early stop @ epoch 30 (best ep 24 val=0.00445)
+[dlinear|L=96] BEST val_mse=0.00445 -> checkpoints\dlinear_L96.pt
+[dlinear|L=192] device=cuda
+  train windows: 17713  val windows: 1809
+  model params: 0.04M
+  ep001 train_mse=0.00806 val_mse=0.00564 lr=4.99e-04 time=2.4s *
+  ep002 train_mse=0.00558 val_mse=0.00522 lr=4.95e-04 time=2.5s *
+  ep003 train_mse=0.00526 val_mse=0.00502 lr=4.88e-04 time=2.9s *
+  ep004 train_mse=0.00510 val_mse=0.00492 lr=4.79e-04 time=2.3s *
+  ep005 train_mse=0.00501 val_mse=0.00485 lr=4.67e-04 time=2.3s *
+  ep006 train_mse=0.00496 val_mse=0.00481 lr=4.53e-04 time=2.3s *
+  ep007 train_mse=0.00492 val_mse=0.00479 lr=4.36e-04 time=2.6s *
+  ep008 train_mse=0.00489 val_mse=0.00476 lr=4.18e-04 time=2.4s *
+  ep009 train_mse=0.00487 val_mse=0.00474 lr=3.98e-04 time=2.1s *
+  ep010 train_mse=0.00486 val_mse=0.00473 lr=3.76e-04 time=2.1s *
+  ep011 train_mse=0.00485 val_mse=0.00472 lr=3.53e-04 time=1.9s *
+  ep012 train_mse=0.00484 val_mse=0.00471 lr=3.29e-04 time=1.9s *
+  ep013 train_mse=0.00483 val_mse=0.00470 lr=3.04e-04 time=1.9s *
+  ep014 train_mse=0.00482 val_mse=0.00470 lr=2.78e-04 time=2.0s *
+  ep015 train_mse=0.00482 val_mse=0.00469 lr=2.53e-04 time=1.9s *
+  ep016 train_mse=0.00482 val_mse=0.00469 lr=2.27e-04 time=1.9s *
+  ep017 train_mse=0.00481 val_mse=0.00469 lr=2.01e-04 time=1.9s *
+  ep018 train_mse=0.00481 val_mse=0.00468 lr=1.76e-04 time=1.9s *
+  ep019 train_mse=0.00481 val_mse=0.00468 lr=1.52e-04 time=1.9s
+  ep020 train_mse=0.00481 val_mse=0.00468 lr=1.29e-04 time=1.9s *
+  ep021 train_mse=0.00480 val_mse=0.00467 lr=1.07e-04 time=1.9s *
+  ep022 train_mse=0.00480 val_mse=0.00467 lr=8.69e-05 time=1.9s
+  ep023 train_mse=0.00480 val_mse=0.00467 lr=6.86e-05 time=1.9s
+  ep024 train_mse=0.00480 val_mse=0.00467 lr=5.23e-05 time=2.0s
+  ep025 train_mse=0.00480 val_mse=0.00467 lr=3.82e-05 time=2.0s *
+  ep026 train_mse=0.00480 val_mse=0.00467 lr=2.64e-05 time=2.1s *
+  ep027 train_mse=0.00480 val_mse=0.00467 lr=1.71e-05 time=2.1s *
+  ep028 train_mse=0.00480 val_mse=0.00467 lr=1.04e-05 time=2.2s *
+  ep029 train_mse=0.00480 val_mse=0.00467 lr=6.36e-06 time=2.1s *
+  ep030 train_mse=0.00480 val_mse=0.00467 lr=5.00e-06 time=2.1s
+[dlinear|L=192] BEST val_mse=0.00467 -> checkpoints\dlinear_L192.pt
+[dlinear|L=336] device=cuda
+  train windows: 17569  val windows: 1665
+  model params: 0.07M
+  ep001 train_mse=0.00853 val_mse=0.00607 lr=4.99e-04 time=2.5s *
+  ep002 train_mse=0.00608 val_mse=0.00565 lr=4.95e-04 time=2.6s *
+  ep003 train_mse=0.00576 val_mse=0.00545 lr=4.88e-04 time=2.3s *
+  ep004 train_mse=0.00561 val_mse=0.00536 lr=4.79e-04 time=2.5s *
+  ep005 train_mse=0.00553 val_mse=0.00530 lr=4.67e-04 time=2.4s *
+  ep006 train_mse=0.00547 val_mse=0.00525 lr=4.53e-04 time=2.3s *
+  ep007 train_mse=0.00543 val_mse=0.00522 lr=4.36e-04 time=2.4s *
+  ep008 train_mse=0.00541 val_mse=0.00519 lr=4.18e-04 time=2.3s *
+  ep009 train_mse=0.00539 val_mse=0.00517 lr=3.98e-04 time=2.4s *
+  ep010 train_mse=0.00537 val_mse=0.00516 lr=3.76e-04 time=2.4s *
+  ep011 train_mse=0.00537 val_mse=0.00515 lr=3.53e-04 time=2.4s *
+  ep012 train_mse=0.00535 val_mse=0.00514 lr=3.29e-04 time=2.4s *
+  ep013 train_mse=0.00535 val_mse=0.00513 lr=3.04e-04 time=2.2s *
+  ep014 train_mse=0.00534 val_mse=0.00513 lr=2.78e-04 time=2.4s *
+  ep015 train_mse=0.00534 val_mse=0.00512 lr=2.53e-04 time=2.3s *
+  ep016 train_mse=0.00533 val_mse=0.00512 lr=2.27e-04 time=2.2s *
+  ep017 train_mse=0.00533 val_mse=0.00512 lr=2.01e-04 time=2.2s *
+  ep018 train_mse=0.00533 val_mse=0.00512 lr=1.76e-04 time=2.2s *
+  ep019 train_mse=0.00533 val_mse=0.00511 lr=1.52e-04 time=2.2s *
+  ep020 train_mse=0.00532 val_mse=0.00511 lr=1.29e-04 time=2.5s
+  ep021 train_mse=0.00532 val_mse=0.00511 lr=1.07e-04 time=2.4s
+  ep022 train_mse=0.00532 val_mse=0.00511 lr=8.69e-05 time=2.3s *
+  ep023 train_mse=0.00532 val_mse=0.00511 lr=6.86e-05 time=2.3s
+  ep024 train_mse=0.00532 val_mse=0.00511 lr=5.23e-05 time=2.3s *
+  ep025 train_mse=0.00532 val_mse=0.00511 lr=3.82e-05 time=2.3s *
+  ep026 train_mse=0.00532 val_mse=0.00511 lr=2.64e-05 time=2.5s *
+  ep027 train_mse=0.00532 val_mse=0.00511 lr=1.71e-05 time=2.4s *
+  ep028 train_mse=0.00532 val_mse=0.00511 lr=1.04e-05 time=2.4s
+  ep029 train_mse=0.00532 val_mse=0.00511 lr=6.36e-06 time=2.7s
+  ep030 train_mse=0.00531 val_mse=0.00510 lr=5.00e-06 time=2.4s
+[dlinear|L=336] BEST val_mse=0.00511 -> checkpoints\dlinear_L336.pt
+[dlinear|L=720] device=cuda
+  train windows: 17185  val windows: 1281
+  model params: 0.14M
+  ep001 train_mse=0.00962 val_mse=0.00673 lr=4.99e-04 time=3.8s *
+  ep002 train_mse=0.00719 val_mse=0.00631 lr=4.95e-04 time=4.1s *
+  ep003 train_mse=0.00688 val_mse=0.00613 lr=4.88e-04 time=3.8s *
+  ep004 train_mse=0.00674 val_mse=0.00601 lr=4.79e-04 time=4.0s *
+  ep005 train_mse=0.00666 val_mse=0.00594 lr=4.67e-04 time=3.9s *
+  ep006 train_mse=0.00660 val_mse=0.00590 lr=4.53e-04 time=3.9s *
+  ep007 train_mse=0.00657 val_mse=0.00587 lr=4.36e-04 time=3.9s *
+  ep008 train_mse=0.00655 val_mse=0.00586 lr=4.18e-04 time=3.7s *
+  ep009 train_mse=0.00653 val_mse=0.00583 lr=3.98e-04 time=3.8s *
+  ep010 train_mse=0.00651 val_mse=0.00582 lr=3.76e-04 time=3.8s *
+  ep011 train_mse=0.00650 val_mse=0.00581 lr=3.53e-04 time=3.8s *
+  ep012 train_mse=0.00650 val_mse=0.00580 lr=3.29e-04 time=3.8s *
+  ep013 train_mse=0.00649 val_mse=0.00580 lr=3.04e-04 time=3.8s
+  ep014 train_mse=0.00648 val_mse=0.00579 lr=2.78e-04 time=3.9s *
+  ep015 train_mse=0.00648 val_mse=0.00578 lr=2.53e-04 time=4.0s *
+  ep016 train_mse=0.00648 val_mse=0.00578 lr=2.27e-04 time=3.8s
+  ep017 train_mse=0.00647 val_mse=0.00578 lr=2.01e-04 time=3.9s
+  ep018 train_mse=0.00647 val_mse=0.00578 lr=1.76e-04 time=3.8s
+  ep019 train_mse=0.00647 val_mse=0.00577 lr=1.52e-04 time=3.8s *
+  ep020 train_mse=0.00647 val_mse=0.00577 lr=1.29e-04 time=3.9s *
+  ep021 train_mse=0.00647 val_mse=0.00577 lr=1.07e-04 time=4.0s *
+  ep022 train_mse=0.00646 val_mse=0.00577 lr=8.69e-05 time=3.9s
+  ep023 train_mse=0.00646 val_mse=0.00577 lr=6.86e-05 time=4.0s
+  ep024 train_mse=0.00646 val_mse=0.00577 lr=5.23e-05 time=4.1s *
+  ep025 train_mse=0.00646 val_mse=0.00577 lr=3.82e-05 time=4.2s
+  ep026 train_mse=0.00646 val_mse=0.00577 lr=2.64e-05 time=4.2s *
+  ep027 train_mse=0.00646 val_mse=0.00577 lr=1.71e-05 time=4.1s
+  ep028 train_mse=0.00646 val_mse=0.00577 lr=1.04e-05 time=4.0s *
+  ep029 train_mse=0.00646 val_mse=0.00577 lr=6.36e-06 time=4.2s *
+  ep030 train_mse=0.00646 val_mse=0.00577 lr=5.00e-06 time=4.3s *
+[dlinear|L=720] BEST val_mse=0.00577 -> checkpoints\dlinear_L720.pt
+[patchtst|L=96] device=cuda
+  train windows: 17809  val windows: 1905
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 0.18M
+  ep001 train_mse=0.00713 val_mse=0.00464 lr=4.99e-04 time=20.7s *
+  ep002 train_mse=0.00515 val_mse=0.00444 lr=4.95e-04 time=21.3s *
+  ep003 train_mse=0.00482 val_mse=0.00429 lr=4.88e-04 time=21.6s *
+  ep004 train_mse=0.00462 val_mse=0.00418 lr=4.79e-04 time=21.6s *
+  ep005 train_mse=0.00449 val_mse=0.00424 lr=4.67e-04 time=21.9s
+  ep006 train_mse=0.00441 val_mse=0.00416 lr=4.53e-04 time=22.1s *
+  ep007 train_mse=0.00435 val_mse=0.00406 lr=4.36e-04 time=22.1s *
+  ep008 train_mse=0.00431 val_mse=0.00397 lr=4.18e-04 time=22.3s *
+  ep009 train_mse=0.00427 val_mse=0.00399 lr=3.98e-04 time=22.7s
+  ep010 train_mse=0.00424 val_mse=0.00392 lr=3.76e-04 time=22.6s *
+  ep011 train_mse=0.00421 val_mse=0.00391 lr=3.53e-04 time=22.3s *
+  ep012 train_mse=0.00419 val_mse=0.00385 lr=3.29e-04 time=22.8s *
+  ep013 train_mse=0.00417 val_mse=0.00384 lr=3.04e-04 time=22.5s *
+  ep014 train_mse=0.00415 val_mse=0.00384 lr=2.78e-04 time=22.8s
+  ep015 train_mse=0.00414 val_mse=0.00384 lr=2.53e-04 time=22.6s *
+  ep016 train_mse=0.00412 val_mse=0.00380 lr=2.27e-04 time=22.4s *
+  ep017 train_mse=0.00411 val_mse=0.00378 lr=2.01e-04 time=23.1s *
+  ep018 train_mse=0.00410 val_mse=0.00379 lr=1.76e-04 time=22.4s
+  ep019 train_mse=0.00409 val_mse=0.00379 lr=1.52e-04 time=22.8s
+  ep020 train_mse=0.00409 val_mse=0.00377 lr=1.29e-04 time=22.8s *
+  ep021 train_mse=0.00408 val_mse=0.00377 lr=1.07e-04 time=22.9s *
+  ep022 train_mse=0.00407 val_mse=0.00376 lr=8.69e-05 time=22.6s *
+  ep023 train_mse=0.00407 val_mse=0.00376 lr=6.86e-05 time=23.1s
+  ep024 train_mse=0.00406 val_mse=0.00376 lr=5.23e-05 time=23.0s
+  ep025 train_mse=0.00406 val_mse=0.00375 lr=3.82e-05 time=23.3s *
+  ep026 train_mse=0.00406 val_mse=0.00375 lr=2.64e-05 time=22.6s *
+  ep027 train_mse=0.00406 val_mse=0.00375 lr=1.71e-05 time=22.4s *
+  ep028 train_mse=0.00406 val_mse=0.00375 lr=1.04e-05 time=22.7s *
+  ep029 train_mse=0.00406 val_mse=0.00375 lr=6.36e-06 time=23.0s
+  ep030 train_mse=0.00405 val_mse=0.00375 lr=5.00e-06 time=22.9s
+[patchtst|L=96] BEST val_mse=0.00375 -> checkpoints\patchtst_L96.pt
+[patchtst|L=192] device=cuda
+  train windows: 17713  val windows: 1809
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 0.25M
+  ep001 train_mse=0.00720 val_mse=0.00489 lr=4.99e-04 time=23.6s *
+  ep002 train_mse=0.00523 val_mse=0.00474 lr=4.95e-04 time=24.1s *
+  ep003 train_mse=0.00495 val_mse=0.00462 lr=4.88e-04 time=23.6s *
+  ep004 train_mse=0.00481 val_mse=0.00456 lr=4.79e-04 time=24.4s *
+  ep005 train_mse=0.00470 val_mse=0.00446 lr=4.67e-04 time=23.7s *
+  ep006 train_mse=0.00463 val_mse=0.00443 lr=4.53e-04 time=24.4s *
+  ep007 train_mse=0.00457 val_mse=0.00441 lr=4.36e-04 time=24.1s *
+  ep008 train_mse=0.00453 val_mse=0.00440 lr=4.18e-04 time=23.4s *
+  ep009 train_mse=0.00450 val_mse=0.00434 lr=3.98e-04 time=24.1s *
+  ep010 train_mse=0.00448 val_mse=0.00435 lr=3.76e-04 time=23.9s
+  ep011 train_mse=0.00445 val_mse=0.00430 lr=3.53e-04 time=24.0s *
+  ep012 train_mse=0.00443 val_mse=0.00425 lr=3.29e-04 time=23.2s *
+  ep013 train_mse=0.00441 val_mse=0.00424 lr=3.04e-04 time=22.8s *
+  ep014 train_mse=0.00439 val_mse=0.00425 lr=2.78e-04 time=23.1s
+  ep015 train_mse=0.00438 val_mse=0.00419 lr=2.53e-04 time=22.7s *
+  ep016 train_mse=0.00436 val_mse=0.00417 lr=2.27e-04 time=22.7s *
+  ep017 train_mse=0.00435 val_mse=0.00417 lr=2.01e-04 time=23.0s *
+  ep018 train_mse=0.00434 val_mse=0.00416 lr=1.76e-04 time=22.5s *
+  ep019 train_mse=0.00433 val_mse=0.00415 lr=1.52e-04 time=22.6s *
+  ep020 train_mse=0.00432 val_mse=0.00414 lr=1.29e-04 time=22.8s *
+  ep021 train_mse=0.00432 val_mse=0.00414 lr=1.07e-04 time=22.8s *
+  ep022 train_mse=0.00431 val_mse=0.00413 lr=8.69e-05 time=22.7s *
+  ep023 train_mse=0.00431 val_mse=0.00413 lr=6.86e-05 time=22.8s
+  ep024 train_mse=0.00430 val_mse=0.00413 lr=5.23e-05 time=22.9s
+  ep025 train_mse=0.00430 val_mse=0.00412 lr=3.82e-05 time=23.4s *
+  ep026 train_mse=0.00430 val_mse=0.00413 lr=2.64e-05 time=22.8s
+  ep027 train_mse=0.00430 val_mse=0.00412 lr=1.71e-05 time=22.7s
+  ep028 train_mse=0.00429 val_mse=0.00412 lr=1.04e-05 time=22.7s *
+  ep029 train_mse=0.00429 val_mse=0.00412 lr=6.36e-06 time=22.7s
+  ep030 train_mse=0.00429 val_mse=0.00412 lr=5.00e-06 time=22.4s
+[patchtst|L=192] BEST val_mse=0.00412 -> checkpoints\patchtst_L192.pt
+[patchtst|L=336] device=cuda
+  train windows: 17569  val windows: 1665
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 0.36M
+  ep001 train_mse=0.00773 val_mse=0.00535 lr=4.99e-04 time=22.9s *
+  ep002 train_mse=0.00575 val_mse=0.00517 lr=4.95e-04 time=22.7s *
+  ep003 train_mse=0.00548 val_mse=0.00507 lr=4.88e-04 time=22.9s *
+  ep004 train_mse=0.00534 val_mse=0.00502 lr=4.79e-04 time=22.8s *
+  ep005 train_mse=0.00524 val_mse=0.00495 lr=4.67e-04 time=22.7s *
+  ep006 train_mse=0.00515 val_mse=0.00491 lr=4.53e-04 time=22.8s *
+  ep007 train_mse=0.00510 val_mse=0.00483 lr=4.36e-04 time=23.0s *
+  ep008 train_mse=0.00506 val_mse=0.00482 lr=4.18e-04 time=23.1s *
+  ep009 train_mse=0.00502 val_mse=0.00478 lr=3.98e-04 time=23.4s *
+  ep010 train_mse=0.00500 val_mse=0.00473 lr=3.76e-04 time=22.9s *
+  ep011 train_mse=0.00497 val_mse=0.00471 lr=3.53e-04 time=22.9s *
+  ep012 train_mse=0.00495 val_mse=0.00469 lr=3.29e-04 time=23.1s *
+  ep013 train_mse=0.00493 val_mse=0.00466 lr=3.04e-04 time=23.0s *
+  ep014 train_mse=0.00491 val_mse=0.00463 lr=2.78e-04 time=23.3s *
+  ep015 train_mse=0.00489 val_mse=0.00464 lr=2.53e-04 time=22.6s
+  ep016 train_mse=0.00488 val_mse=0.00461 lr=2.27e-04 time=22.8s *
+  ep017 train_mse=0.00487 val_mse=0.00461 lr=2.01e-04 time=22.9s
+  ep018 train_mse=0.00486 val_mse=0.00460 lr=1.76e-04 time=22.8s *
+  ep019 train_mse=0.00485 val_mse=0.00458 lr=1.52e-04 time=22.8s *
+  ep020 train_mse=0.00484 val_mse=0.00458 lr=1.29e-04 time=22.7s
+  ep021 train_mse=0.00484 val_mse=0.00458 lr=1.07e-04 time=22.6s
+  ep022 train_mse=0.00483 val_mse=0.00457 lr=8.69e-05 time=22.8s *
+  ep023 train_mse=0.00483 val_mse=0.00458 lr=6.86e-05 time=23.2s
+  ep024 train_mse=0.00482 val_mse=0.00456 lr=5.23e-05 time=23.0s *
+  ep025 train_mse=0.00482 val_mse=0.00455 lr=3.82e-05 time=23.0s *
+  ep026 train_mse=0.00482 val_mse=0.00456 lr=2.64e-05 time=22.9s
+  ep027 train_mse=0.00481 val_mse=0.00455 lr=1.71e-05 time=23.0s *
+  ep028 train_mse=0.00481 val_mse=0.00455 lr=1.04e-05 time=22.9s
+  ep029 train_mse=0.00481 val_mse=0.00455 lr=6.36e-06 time=23.0s
+  ep030 train_mse=0.00481 val_mse=0.00456 lr=5.00e-06 time=23.0s
+[patchtst|L=336] BEST val_mse=0.00455 -> checkpoints\patchtst_L336.pt
+[patchtst|L=720] device=cuda
+  train windows: 17185  val windows: 1281
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  model params: 0.66M
+  ep001 train_mse=0.00927 val_mse=0.00600 lr=4.99e-04 time=23.8s *
+  ep002 train_mse=0.00700 val_mse=0.00588 lr=4.95e-04 time=23.6s *
+  ep003 train_mse=0.00670 val_mse=0.00575 lr=4.88e-04 time=23.6s *
+  ep004 train_mse=0.00657 val_mse=0.00578 lr=4.79e-04 time=23.7s
+  ep005 train_mse=0.00648 val_mse=0.00572 lr=4.67e-04 time=23.7s *
+  ep006 train_mse=0.00639 val_mse=0.00564 lr=4.53e-04 time=23.7s *
+  ep007 train_mse=0.00632 val_mse=0.00554 lr=4.36e-04 time=23.6s *
+  ep008 train_mse=0.00627 val_mse=0.00552 lr=4.18e-04 time=23.6s *
+  ep009 train_mse=0.00622 val_mse=0.00549 lr=3.98e-04 time=23.7s *
+  ep010 train_mse=0.00619 val_mse=0.00546 lr=3.76e-04 time=23.8s *
+  ep011 train_mse=0.00616 val_mse=0.00549 lr=3.53e-04 time=23.5s
+  ep012 train_mse=0.00614 val_mse=0.00542 lr=3.29e-04 time=23.7s *
+  ep013 train_mse=0.00611 val_mse=0.00537 lr=3.04e-04 time=23.5s *
+  ep014 train_mse=0.00610 val_mse=0.00538 lr=2.78e-04 time=23.6s
+  ep015 train_mse=0.00608 val_mse=0.00548 lr=2.53e-04 time=23.7s
+  ep016 train_mse=0.00606 val_mse=0.00532 lr=2.27e-04 time=23.6s *
+  ep017 train_mse=0.00605 val_mse=0.00526 lr=2.01e-04 time=23.6s *
+  ep018 train_mse=0.00604 val_mse=0.00536 lr=1.76e-04 time=23.9s
+  ep019 train_mse=0.00602 val_mse=0.00531 lr=1.52e-04 time=23.6s
+  ep020 train_mse=0.00602 val_mse=0.00530 lr=1.29e-04 time=23.6s
+  ep021 train_mse=0.00601 val_mse=0.00533 lr=1.07e-04 time=23.7s
+  ep022 train_mse=0.00600 val_mse=0.00524 lr=8.69e-05 time=23.8s *
+  ep023 train_mse=0.00600 val_mse=0.00527 lr=6.86e-05 time=23.6s
+  ep024 train_mse=0.00599 val_mse=0.00529 lr=5.23e-05 time=23.8s
+  ep025 train_mse=0.00599 val_mse=0.00529 lr=3.82e-05 time=23.7s
+  ep026 train_mse=0.00598 val_mse=0.00530 lr=2.64e-05 time=23.6s
+  ep027 train_mse=0.00598 val_mse=0.00529 lr=1.71e-05 time=23.6s
+  ep028 train_mse=0.00598 val_mse=0.00530 lr=1.04e-05 time=23.7s
+  early stop @ epoch 28 (best ep 22 val=0.00524)
+[patchtst|L=720] BEST val_mse=0.00524 -> checkpoints\patchtst_L720.pt
+
+=== Summary ===
+  itransformer L= 96  val_mse=0.00327
+  itransformer L=192  val_mse=0.00382
+  itransformer L=336  val_mse=0.00423
+  itransformer L=720  val_mse=0.00468
+       dlinear L= 96  val_mse=0.00445
+       dlinear L=192  val_mse=0.00467
+       dlinear L=336  val_mse=0.00511
+       dlinear L=720  val_mse=0.00577
+      patchtst L= 96  val_mse=0.00375
+      patchtst L=192  val_mse=0.00412
+      patchtst L=336  val_mse=0.00455
+      patchtst L=720  val_mse=0.00524

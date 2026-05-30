@@ -2,7 +2,73 @@
   {
     "model_name": "itransformer",
     "pred_len": 96,
-    "best_val_mse": 0.0041573730762444975,
+    "best_val_mse": 0.00327108229322592,
     "ckpt": "checkpoints\\itransformer_L96.pt"
+  },
+  {
+    "model_name": "itransformer",
+    "pred_len": 192,
+    "best_val_mse": 0.0038238272342713516,
+    "ckpt": "checkpoints\\itransformer_L192.pt"
+  },
+  {
+    "model_name": "itransformer",
+    "pred_len": 336,
+    "best_val_mse": 0.004230065004688876,
+    "ckpt": "checkpoints\\itransformer_L336.pt"
+  },
+  {
+    "model_name": "itransformer",
+    "pred_len": 720,
+    "best_val_mse": 0.00467901045228242,
+    "ckpt": "checkpoints\\itransformer_L720.pt"
+  },
+  {
+    "model_name": "dlinear",
+    "pred_len": 96,
+    "best_val_mse": 0.004445508875141828,
+    "ckpt": "checkpoints\\dlinear_L96.pt"
+  },
+  {
+    "model_name": "dlinear",
+    "pred_len": 192,
+    "best_val_mse": 0.004671416524279419,
+    "ckpt": "checkpoints\\dlinear_L192.pt"
+  },
+  {
+    "model_name": "dlinear",
+    "pred_len": 336,
+    "best_val_mse": 0.0051050299248026456,
+    "ckpt": "checkpoints\\dlinear_L336.pt"
+  },
+  {
+    "model_name": "dlinear",
+    "pred_len": 720,
+    "best_val_mse": 0.005765824360863604,
+    "ckpt": "checkpoints\\dlinear_L720.pt"
+  },
+  {
+    "model_name": "patchtst",
+    "pred_len": 96,
+    "best_val_mse": 0.003745803312366716,
+    "ckpt": "checkpoints\\patchtst_L96.pt"
+  },
+  {
+    "model_name": "patchtst",
+    "pred_len": 192,
+    "best_val_mse": 0.004117091874600072,
+    "ckpt": "checkpoints\\patchtst_L192.pt"
+  },
+  {
+    "model_name": "patchtst",
+    "pred_len": 336,
+    "best_val_mse": 0.004548283002278707,
+    "ckpt": "checkpoints\\patchtst_L336.pt"
+  },
+  {
+    "model_name": "patchtst",
+    "pred_len": 720,
+    "best_val_mse": 0.005240228396027011,
+    "ckpt": "checkpoints\\patchtst_L720.pt"
   }
 ]

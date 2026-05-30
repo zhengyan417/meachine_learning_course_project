@@ -1,0 +1,32 @@
+device=cuda
+
+== L=96  val windows=1905  using 3 model(s)
+C:\soft\tools\anaconda\envs\d2l\Lib\site-packages\torch\nn\modules\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+   itransformer  re-eval mse=0.003271
+       patchtst  re-eval mse=0.003746
+        dlinear  re-eval mse=0.004446
+   ENSEMBLE   mse=0.003404  weights=[0.383, 0.335, 0.282]
+== L=192  val windows=1809  using 3 model(s)
+   itransformer  re-eval mse=0.003824
+       patchtst  re-eval mse=0.004117
+        dlinear  re-eval mse=0.004671
+   ENSEMBLE   mse=0.003937  weights=[0.364, 0.338, 0.298]
+== L=336  val windows=1665  using 3 model(s)
+   itransformer  re-eval mse=0.004230
+       patchtst  re-eval mse=0.004548
+        dlinear  re-eval mse=0.005105
+   ENSEMBLE   mse=0.004288  weights=[0.362, 0.337, 0.3]
+== L=720  val windows=1281  using 3 model(s)
+   itransformer  re-eval mse=0.004679
+       patchtst  re-eval mse=0.005240
+        dlinear  re-eval mse=0.005766
+   ENSEMBLE   mse=0.004658  weights=[0.37, 0.33, 0.3]
+
+======================================
+  L= 96  ensemble val_mse = 0.003404
+  L=192  ensemble val_mse = 0.003937
+  L=336  ensemble val_mse = 0.004288
+  L=720  ensemble val_mse = 0.004658
+  AVERAGE          = 0.004072
+======================================
